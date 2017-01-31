@@ -13,6 +13,6 @@ Word(String word, Rect rect)
 | y | int | The y-coordinate of the top left corner of the rectangle surrounding the word in the image. |
 
 ### Methods
-| Method Signature | Return Type | Description |
+| Method Signature | Type | Description |
 | :-------------: |:-------------:| :-------------:|
 | toString() | String | String representation of the Word: "\<word\>(x, y)(width, height)". |
