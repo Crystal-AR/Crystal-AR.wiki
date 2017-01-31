@@ -10,23 +10,16 @@ Languages supported by Tesseract can be found at [tesseract-ocr](https://github.
 
 ### Setup Crystal-AR
 1. File > New > New Module > Import .AAR Package
-2. Make sure the module is included in settings.gradle:
-
->':crystal-ar-release'
-
-3. Add the module to your application's dependencies list:
-
->compile project(":crystal-ar-release")
-
+2. Make sure the module is included in settings.gradle:  
+>':crystal-ar-release'  
+3. Add the module to your application's dependencies list:  
+>compile project(":crystal-ar-release")  
 4. You are now ready to start using Crystal-AR!
 
 ### Running CrystalAR
-1. Import the library in your Java file using:
-
->import com.crystal_ar.crystal_ar.*
-
-2. Initialize CrystalAR(context), set the language(s) and process an image.
-
+1. Import the library in your Java file using:  
+>import com.crystal_ar.crystal_ar.*  
+2. Initialize CrystalAR(context), set the language(s) and process an image.  
 >CrystalAR crystalAR = new CrystalAR(context);  
 crystalAR.setLanguage("eng");  
 cyrstalAR.processImage(bitmap);
