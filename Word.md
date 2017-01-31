@@ -1,4 +1,3 @@
-# Word
 Class for storing words and their bounds found using Tesseract. 
 
 ### Constructors
