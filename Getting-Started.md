@@ -18,7 +18,7 @@ Languages supported by Tesseract can be found at [tesseract-ocr](https://github.
 
 4. You are now ready to start using Crystal-AR!
 
-### Running CrystalAR
+### Running Crystal-AR
 1. Import the library in your Java file using:  
 >import com.crystal_ar.crystal_ar.*
 
