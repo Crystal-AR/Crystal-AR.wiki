@@ -16,4 +16,4 @@ Word(String word, Rect rect)
 ### Methods
 | Method Signature | Return Type | Description |
 | :-------------: |:-------------:| :-------------:|
-| toString | String | String representation of the Word: <word>(x, y)(width, height). |
+| toString | String | String representation of the Word: "\<word\>(x, y)(width, height)". |
