@@ -9,8 +9,8 @@ Word(String word, Rect rect)
 | height | int | The height of the rectangle surrounding the word. |
 | str | String | The word string itself. |
 | width | int | The width of the rectangle surrounding the word. |
-| x | int | The x-coordinate of the top left corner of the rectangle surrounding the word. |
-| y | int | The y-coordinate of the top left corner of the rectangle surrounding the word. |
+| x | int | The x-coordinate of the top left corner of the rectangle surrounding the word in the image. |
+| y | int | The y-coordinate of the top left corner of the rectangle surrounding the word in the image. |
 
 ### Methods
 | Method Signature | Return Type | Description |
