@@ -2,7 +2,7 @@
 xxx
 
 ## Important
-* Crystal-AR requires a language, do call setLanguage(String language) after initializing it.
+* Do call setLanguage(String language) after initializing Crystal-AR, as it requires a language.
 * processImage(Bitmap bitmap) has to be called before any information can be extracted from the image using Crystal-AR.
 
 ### Constructors
