@@ -30,5 +30,3 @@ Languages supported by Tesseract can be found at [tesseract-ocr](https://github.
 >CrystalAR crystalAR = new CrystalAR(context);  
 crystalAR.setLanguage("eng");  
 cyrstalAR.processImage(bitmap);
-
-you want to use with setLanguage(String language).
