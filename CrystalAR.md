@@ -1,5 +1,4 @@
-# CrystalAR
-xxx
+Class for carrying out the various features that Crystal-AR provides.
 
 ## Important
 * Do call setLanguage(String language) after initializing Crystal-AR, as it requires a language.
