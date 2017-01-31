@@ -8,7 +8,7 @@ Class for carrying out the various tasks that Crystal-AR provides.
 CrystalAR(Context applicationContext)
 
 ### Methods
-| Method Signature | Return type | Description |
+| Method Signature | Type | Description |
 | :-------------: |:-------------:| :-------------:|
 | getEmails() | ArrayList\<String\> | Return an arraylist of emails found in image. |
 | getPhoneNumbers() | ArrayList\<String\> | Return an arraylist of phone numbers found in image. |
