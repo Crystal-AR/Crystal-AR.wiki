@@ -1,5 +1,5 @@
 # Word
-xxx
+Class for storing words and their bounds found using Tesseract. 
 
 ### Constructors
 Word(String word, Rect rect)
