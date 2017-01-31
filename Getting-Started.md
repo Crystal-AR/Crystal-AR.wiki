@@ -6,7 +6,7 @@
 
 >compile 'com.rmtheis:tess-two:5.4.1'
 
-Languages supported by Tesseract can be found at [tesseract-ocr](https://github.com/tesseract-ocr/tessdata)
+Languages supported by Tesseract can be found at [tesseract-ocr](https://github.com/tesseract-ocr/tessdata).
 
 ### Setup Crystal-AR
 1. File > New > New Module > Import .AAR Package
