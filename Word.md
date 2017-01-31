@@ -6,9 +6,9 @@ Word(String word, Rect rect)
 ### Properties
 | Property | Type | Description |
 | :-------------: |:-------------:| :-------------:|
-| height | int | The height of the rectangle surrounding the word. |
+| height | int | The height of the rectangle surrounding the word in the image. |
 | str | String | The word string itself. |
-| width | int | The width of the rectangle surrounding the word. |
+| width | int | The width of the rectangle surrounding the word in the image. |
 | x | int | The x-coordinate of the top left corner of the rectangle surrounding the word in the image. |
 | y | int | The y-coordinate of the top left corner of the rectangle surrounding the word in the image. |
 
