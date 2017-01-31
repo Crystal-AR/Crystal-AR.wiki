@@ -16,4 +16,4 @@ CrystalAR(Context applicationContext)
 | getURLs() | URL[] | Return a list of URLs found in image. |
 | getWords() | Word[] | Return a list of Words found in image. |
 | processImage(Bitmap image) | void | Run Tesseract OCR on image. |
-| setLanguage(String language) | void | Set languages for Tesseract to use. _language_ is a string of three character codes of supported languages. For example, if you wanted to use English and German: "eng+deu". Supported languages can be found at [tesseract-ocr](https://github.com/tesseract-ocr/tessdata). |
+| setLanguage(String language) | void | Set languages for Tesseract to use. _language_ is a string of three character codes for the languages to be supported. Example, English and German: "eng+deu". Supported languages can be found at [tesseract-ocr](https://github.com/tesseract-ocr/tessdata). |
