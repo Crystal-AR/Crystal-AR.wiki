@@ -12,4 +12,6 @@ CornerFinder()
 ### Methods
 | Method Signature | Type | Description |
 | :-------------: |:-------------:| :-------------:|
-| toString() | String | String representation of the Word: "\<word\>(x, y)(width, height)". |
+| findCorners(Bitmap img) | IntPair[] | Finds corners in an image. |
+| findCorners(Bitmap img, int center_x, int center_y) | IntPair[] | Finds corners in an image, assuming that the center of the table is at (center_x, center_y). |
+| findCorners(Bitmap img, int center_x, int center_y, int pt, int ct) | IntPair[] | Finds corners in an image, assuming that the center of the table is at (center_x, center_y) and that both the paint and corner thresholds are met. |
