@@ -5,8 +5,10 @@ Class for carrying out the various tasks that Crystal-AR provides.
 * processImage(Bitmap bitmap) has to be called before any information can be extracted from the image using Crystal-AR.
 
 ### Constructors
-CrystalAR(Context applicationContext) --
-CrystalAR(Context context, Bitmap image)
+CrystalAR(Context applicationContext)
+
+CrystalAR(Context context, Bitmap image)  
+Disclaimer: This constructor assumes that the language used is English and calls processImage() automatically.
 
 ### Methods
 | Method Signature | Type | Description |
