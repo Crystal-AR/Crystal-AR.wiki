@@ -15,10 +15,10 @@ CrystalAR(Context context, Bitmap image)
 | findCorners(Bitmap image) | IntPair[] |  Finds corners in an image. |
 | findCorners(Bitmap image, int cx, int cy) | IntPair[] | Finds corners in an image, assuming that the center of the table is at (cx, cy). |
 | findCorners(Bitmap image, int cx, int cy, int paint_threshold, int corner_threshold) | IntPair[] | Finds corners in an image, assuming that the center of the table is at (cx, cy) and that both the paint and corner thresholds are met. |
-| getEmails() | Words[] | Return an arraylist of Words where each str is an email found in the image. |
-| getPhoneNumbers() | Word[] | Return an arraylist of Words where each str is a phone number found in the image. |
+| getEmails() | List<Word> | Return an arraylist of Words where each str is an email found in the image. |
+| getPhoneNumbers() | List<Word> | Return an arraylist of Words where each str is a phone number found in the image. |
 | getPrimitiveString() | String | Return string of text found in image. |
-| getURLs() | Word[] | Return an arraylist of Words where each str is a URL found in the image. |
+| getURLs() | List<Word> | Return an arraylist of Words where each str is a URL found in the image. |
 | getWords() | Word[] | Return a list of Words found in image. |
 | processImage(Bitmap image) | void | Run Tesseract OCR on image. |
 | replaceWithImage(Bitmap image, String[] toReplace, Bitmap[] toAddImages) | Bitmap | Replaces the given words in the image with the given images. |
