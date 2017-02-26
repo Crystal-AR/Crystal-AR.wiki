@@ -6,12 +6,15 @@ Class for carrying out the various tasks that Crystal-AR provides.
 
 ### Constructors
 CrystalAR(Context applicationContext)
+CrystalAR(Context context, Bitmap image)
 
 ### Methods
 | Method Signature | Type | Description |
 | :-------------: |:-------------:| :-------------:|
 | createRect() | Rect | Returns a rectangle which covers a list of words. |
-| findCorners(
+| findCorners(Bitmap image) | IntPair[] |  Finds corners in an image. |
+| findCorners(Bitmap image, int cx, int cy) | IntPair[] | Finds corners in an image, assuming that the center of the table is at (cx, cy). |
+| findCorners(Bitmap image, int cx, int cy, int paint_threshold, int corner_threshold) | IntPair[] | Finds corners in an image, assuming that the center of the table is at (cx, cy) and that both the paint and corner thresholds are met. |
 | getEmails() | Words[] | Return an arraylist of Words where each str is an email found in the image. |
 | getPhoneNumbers() | Word[] | Return an arraylist of Words where each str is a phone number found in the image. |
 | getPrimitiveString() | String | Return string of text found in image. |
