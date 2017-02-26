@@ -10,10 +10,13 @@ CrystalAR(Context applicationContext)
 ### Methods
 | Method Signature | Type | Description |
 | :-------------: |:-------------:| :-------------:|
-| getEmails() | ArrayList\<String\> | Return an arraylist of emails found in image. |
-| getPhoneNumbers() | ArrayList\<String\> | Return an arraylist of phone numbers found in image. |
+| createRect() | Rect | Returns a rectangle which covers a list of words. |
+| findCorners(
+| getEmails() | Words[] | Return an arraylist of Words where each str is an email found in the image. |
+| getPhoneNumbers() | Word[] | Return an arraylist of Words where each str is a phone number found in the image. |
 | getPrimitiveString() | String | Return string of text found in image. |
-| getURLs() | URL[] | Return a list of URLs found in image. |
+| getURLs() | Word[] | Return an arraylist of Words where each str is a URL found in the image. |
 | getWords() | Word[] | Return a list of Words found in image. |
 | processImage(Bitmap image) | void | Run Tesseract OCR on image. |
+| replaceWithImage(Bitmap image, String[] toReplace, Bitmap[] toAddImages) | Bitmap | Replaces the given words in the image with the given images. |
 | setLanguage(String language) | void | Set languages for Tesseract to use. _language_ is a string of three character codes for the languages to be supported. Example, English and German: "eng+deu". Supported languages can be found at [tesseract-ocr](https://github.com/tesseract-ocr/tessdata). |
