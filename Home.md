@@ -3,5 +3,5 @@ Crystal-AR was developed at Carleton College, Northfield, Minnesota, in 2016/201
 
 Crystal-AR aims to tackle two aspects of augmented reality:
 
-1. Displaying virtual models in images/live feed.
+1. Finding corners in images/live feed.
 2. Recognizing and using text found in images/live feed.
